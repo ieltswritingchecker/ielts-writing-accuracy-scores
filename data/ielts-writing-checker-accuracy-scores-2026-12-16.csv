@@ -1,0 +1,74 @@
+id,source,where_to_find,source_url,module,task,official_score,ielts_writing_checker_1,ielts_writing_checker_2,ielts_writing_checker_3,chatgpt,engnovate,writing9,writing9_shown
+1,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1A, script A; question p. 3, response p. 9",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,5,5,5,5,5,4,3.5,<4
+2,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1A, script B; question p. 3, response p. 10",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,6,5,5,5,5,5,5.5,5.5
+3,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1B, script A; question p. 4, response p. 11",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,6,5,5.5,5.5,5,5,7,7
+4,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1B, script B; question p. 4, response p. 12",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,7,5,5,5,5,5,4.5,4.5
+5,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1C, script A; question p. 5, response p. 13",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,5,5,5,5,5,5,4,4
+6,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1C, script B; question p. 5, response p. 14, 15",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,7,5.5,5.5,5.5,5,5,3.5,<4
+7,IELTS.org Academic Writing sample tasks (2023),"Task 1, prompt 1C, script C; question p. 5, response p. 16, 17",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 1,8.5,8,7,7.5,7,8.5,4,4
+8,IELTS.org Academic Writing sample tasks (2023),"Task 2, prompt 2A, script A; question p. 6, response p. 18",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 2,4,4,4,4,4,3,3.5,<4
+9,IELTS.org Academic Writing sample tasks (2023),"Task 2, prompt 2A, script B; question p. 6, response p. 19, 20",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 2,6.5,6.5,6.5,6.5,5,5,4.5,4.5
+10,IELTS.org Academic Writing sample tasks (2023),"Task 2, prompt 2A, script C; question p. 6, response p. 21, 22",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 2,8.5,6.5,6.5,6.5,6.5,6,5,5
+11,IELTS.org Academic Writing sample tasks (2023),"Task 2, prompt 2B, script A; question p. 7, response p. 23, 24",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 2,5.5,5,5,5,5,4.5,3.5,<4
+12,IELTS.org Academic Writing sample tasks (2023),"Task 2, prompt 2B, script B; question p. 7, response p. 25, 26",https://ielts.org/cdn/Sample-tests/ielts-academic-writing-sample-tasks-2023.pdf,Academic,Task 2,7.5,7,7,7,6,6.5,4.5,4.5
+13,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1A, script A; question p. 3, response p. 8",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,5.5,6,6,6,5,5,3.5,<4
+14,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1A, script B; question p. 3, response p. 9",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,7,6,6,6,6,5.5,4,4
+15,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1B, script A; question p. 4, response p. 10",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,3,4,4,4,4,3,4,4
+16,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1B, script B; question p. 4, response p. 11",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,5.5,5,5.5,5,5,5,4.5,4.5
+17,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1B, script C; question p. 4, response p. 12, 13",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,6,5.5,5.5,5.5,5,4.5,4.5,4.5
+18,IELTS.org General Training Writing sample tasks (2023),"Task 1, prompt 1B, script D; question p. 4, response p. 14, 15",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 1,7,6.5,6.5,6.5,5.5,5.5,5,5
+19,IELTS.org General Training Writing sample tasks (2023),"Task 2, prompt 2A, script A; question p. 5, response p. 16, 17",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 2,5,5,5,5,4,3,3.5,<4
+20,IELTS.org General Training Writing sample tasks (2023),"Task 2, prompt 2A, script B; question p. 5, response p. 18, 19",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 2,8,6.5,6.5,6.5,6,6,4.5,4.5
+21,IELTS.org General Training Writing sample tasks (2023),"Task 2, prompt 2B, script A; question p. 6, response p. 20",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 2,4,4,4,4,4,3.5,3.5,<4
+22,IELTS.org General Training Writing sample tasks (2023),"Task 2, prompt 2B, script B; question p. 6, response p. 21, 22",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 2,6,5,6.5,5,5,4.5,3.5,<4
+23,IELTS.org General Training Writing sample tasks (2023),"Task 2, prompt 2B, script C; question p. 6, response p. 23, 24",https://ielts.org/cdn/Sample-tests/ielts-general-training-writing-sample-tasks-2023.pdf,General Training,Task 2,8.5,7,7,7,6,7,4.5,4.5
+24,IELTS.org computer-delivered Academic Writing samples,"Part 1 (Task 1), candidate response 1; PDF p. 2",https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf,Academic,Task 1,6,6,6,6,6,6.5,6.5,6.5
+25,IELTS.org computer-delivered Academic Writing samples,"Part 1 (Task 1), candidate response 2; PDF p. 3",https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf,Academic,Task 1,4,4.5,4.5,4.5,4,3,3.5,<4
+26,IELTS.org computer-delivered Academic Writing samples,"Part 2 (Task 2), candidate response 1; PDF p. 4",https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf,Academic,Task 2,5.5,5,5,5,5.5,4.5,3.5,<4
+27,IELTS.org computer-delivered Academic Writing samples,"Part 2 (Task 2), candidate response 2; PDF p. 5",https://ielts.org/cdn/computer-delivered-sample-tests-academic-writing/ielts-academic-writing-example-responses-to-parts-1-and-2-with-band-scores-and-examiner-comments.pdf,Academic,Task 2,7.5,6.5,6.5,6.5,6.5,6.5,4.5,4.5
+28,Official IELTS Practice Materials Volume 1,"Academic Writing, example 1, Task 1, sample response 1",,Academic,Task 1,5,5,5,5,5,4,4.5,4.5
+29,Official IELTS Practice Materials Volume 1,"Academic Writing, example 1, Task 2, sample response 2",,Academic,Task 2,3.5,4,4,4,4,3.5,4,4
+30,Official IELTS Practice Materials Volume 1,"Academic Writing, example 2, Task 1, sample response 3",,Academic,Task 1,7,6.5,6.5,6.5,6,6,5.5,5.5
+31,Official IELTS Practice Materials Volume 1,"Academic Writing, example 2, Task 2, sample response 4",,Academic,Task 2,6,6.5,6.5,6.5,5.5,5,4.5,4.5
+32,Official IELTS Practice Materials Volume 1,"Academic Writing, example 3, Task 1, sample response 5",,Academic,Task 1,4,5,5,5,4.5,3.5,4.5,4.5
+33,Official IELTS Practice Materials Volume 1,"Academic Writing, example 3, Task 2, sample response 6",,Academic,Task 2,5,5,5,5,5,4,4,4
+34,Official IELTS Practice Materials Volume 1,"General Training Writing, example 1, Task 1, sample response 7",,General Training,Task 1,6.5,6,6,6.5,6,6.5,4.5,4.5
+35,Official IELTS Practice Materials Volume 1,"General Training Writing, example 1, Task 2, sample response 8",,General Training,Task 2,7,6.5,7,7,6,6.5,5,5
+36,Official IELTS Practice Materials Volume 1,"General Training Writing, example 2, Task 1, sample response 9",,General Training,Task 1,5.5,6,6,6,5,4.5,5,5
+37,Official IELTS Practice Materials Volume 1,"General Training Writing, example 2, Task 2, sample response 10",,General Training,Task 2,4.5,5,5,5,5,4,4,4
+38,Official IELTS Practice Materials Volume 2,"Academic Writing, example 1, Task 1, sample response 1",,Academic,Task 1,5.5,6,6,6,5.5,6,6.5,6.5
+39,Official IELTS Practice Materials Volume 2,"Academic Writing, example 1, Task 2, sample response 2",,Academic,Task 2,4.5,5,5,5,4.5,4,3.5,<4
+40,Official IELTS Practice Materials Volume 2,"Academic Writing, example 2, Task 1, sample response 3",,Academic,Task 1,7.5,7,7,7,6.5,7,4.5,4.5
+41,Official IELTS Practice Materials Volume 2,"Academic Writing, example 2, Task 2, sample response 4",,Academic,Task 2,7,8,7.5,7,7,7,6,6
+42,Official IELTS Practice Materials Volume 2,"Academic Writing, example 3, Task 1, sample response 5",,Academic,Task 1,4,4,4.5,4.5,4,3,3.5,<4
+43,Official IELTS Practice Materials Volume 2,"Academic Writing, example 3, Task 2, sample response 6",,Academic,Task 2,3.5,5,5,5,5,4,4,4
+44,Official IELTS Practice Materials Volume 2,"General Training Writing, example 1, Task 1, sample response 7",,General Training,Task 1,7.5,7,7,6.5,7,6.5,5,5
+45,Official IELTS Practice Materials Volume 2,"General Training Writing, example 1, Task 2, sample response 8",,General Training,Task 2,6,6.5,6.5,6.5,5.5,5,4.5,4.5
+46,Official IELTS Practice Materials Volume 2,"General Training Writing, example 2, Task 1, sample response 9",,General Training,Task 1,6,6,6,6,5.5,5,4.5,4.5
+47,Official IELTS Practice Materials Volume 2,"General Training Writing, example 2, Task 2, sample response 10",,General Training,Task 2,5,5,5,5,5,4,4.5,4.5
+48,Cambridge IELTS 18 Academic,"Test 1, Writing Task 1, sample answer",,Academic,Task 1,6,6,6,6,5.5,6,6.5,6.5
+49,Cambridge IELTS 18 Academic,"Test 2, Writing Task 1, sample answer",,Academic,Task 1,5.5,5.5,6,6,5,5.5,4,4
+50,Cambridge IELTS 19 Academic,"Test 1, Writing Task 1, sample answer",,Academic,Task 1,6.5,6.5,6.5,6.5,6,5.5,4.5,4.5
+51,Cambridge IELTS 19 Academic,"Test 1, Writing Task 2, sample answer",,Academic,Task 2,6,6.5,6.5,6.5,5.5,5.5,4.5,4.5
+52,Cambridge IELTS 19 Academic,"Test 2, Writing Task 1, sample answer",,Academic,Task 1,6.5,6,6,6,5.5,6.5,3.5,<4
+53,Cambridge IELTS 19 Academic,"Test 2, Writing Task 2, sample answer",,Academic,Task 2,6,7.5,7.5,7.5,6,6.5,5,5
+54,Cambridge IELTS 19 Academic,"Test 3, Writing Task 1, sample answer",,Academic,Task 1,6.5,6.5,6.5,6.5,6,6,6.5,6.5
+55,Cambridge IELTS 19 Academic,"Test 3, Writing Task 2, sample answer",,Academic,Task 2,7,6.5,6.5,6.5,6,5.5,4.5,4.5
+56,Cambridge IELTS 19 Academic,"Test 4, Writing Task 1, sample answer",,Academic,Task 1,5,5,5,5,4.5,4,6,6
+57,Cambridge IELTS 19 Academic,"Test 4, Writing Task 2, sample answer",,Academic,Task 2,6,6.5,6.5,6.5,5.5,5.5,4.5,4.5
+58,Cambridge IELTS 19 General Training,"Test 1, Writing Task 1, sample answer",,General Training,Task 1,6,6.5,6.5,6.5,6,5.5,5,5
+59,Cambridge IELTS 19 General Training,"Test 1, Writing Task 2, sample answer",,General Training,Task 2,6,5,5.5,5,5,4,4.5,4.5
+60,Cambridge IELTS 19 General Training,"Test 2, Writing Task 1, sample answer",,General Training,Task 1,5,5,5,4,4.5,4,4.5,4.5
+61,Cambridge IELTS 19 General Training,"Test 2, Writing Task 2, sample answer",,General Training,Task 2,6.5,6.5,6.5,6.5,6,5.5,5,5
+62,Cambridge IELTS 19 General Training,"Test 3, Writing Task 1, sample answer",,General Training,Task 1,5.5,6,6,6,5,4.5,5,5
+63,Cambridge IELTS 19 General Training,"Test 3, Writing Task 2, sample answer",,General Training,Task 2,5.5,5.5,5.5,5.5,5,4,4.5,4.5
+64,Cambridge IELTS 19 General Training,"Test 4, Writing Task 1, sample answer",,General Training,Task 1,6,5.5,6,6,5,5,4.5,4.5
+65,Cambridge IELTS 19 General Training,"Test 4, Writing Task 2, sample answer",,General Training,Task 2,6.5,6.5,6.5,6.5,6,5.5,4.5,4.5
+66,Cambridge IELTS 20 Academic,"Test 1, Writing Task 1, sample answer",,Academic,Task 1,5.5,5,5,5,5,4.5,4,4
+67,Cambridge IELTS 20 Academic,"Test 1, Writing Task 2, sample answer",,Academic,Task 2,6.5,6.5,6.5,6.5,5.5,5,4,4
+68,Cambridge IELTS 20 Academic,"Test 2, Writing Task 1, sample answer",,Academic,Task 1,6,6,5.5,6,5.5,5,3.5,<4
+69,Cambridge IELTS 20 Academic,"Test 2, Writing Task 2, sample answer",,Academic,Task 2,7,6.5,6.5,6.5,6,5.5,4.5,4.5
+70,Cambridge IELTS 20 Academic,"Test 3, Writing Task 1, sample answer",,Academic,Task 1,5,5,5,5,5,5,3.5,<4
+71,Cambridge IELTS 20 Academic,"Test 3, Writing Task 2, sample answer",,Academic,Task 2,7.5,7,7.5,7.5,6,6.5,4.5,4.5
+72,Cambridge IELTS 20 Academic,"Test 4, Writing Task 1, sample answer",,Academic,Task 1,6,6,5.5,6,5.5,5.5,5.5,5.5
+73,Cambridge IELTS 20 Academic,"Test 4, Writing Task 2, sample answer",,Academic,Task 2,7,6.5,7,6.5,6.5,6.5,4.5,4.5
